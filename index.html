@@ -44,7 +44,37 @@
     const map = L.map('map', { crs: L.CRS.Simple, minZoom: -2 });
     L.imageOverlay('2025-vendor-map.png', imageBounds).addTo(map);
     map.fitBounds(imageBounds);
+    // --- CLICK-TO-GET-COORDINATES HELPER ---
+const isEditMode = new URLSearchParams(window.location.search).get('edit') === 'true';
 
+if (isEditMode) {
+  // Create a floating coordinate banner
+  const banner = document.createElement('div');
+  banner.style.cssText = 'position:fixed; bottom:20px; left:50%; transform:translateX(-50%); background:#0f172a; color:#fff; padding:12px 20px; border-radius:8px; z-index:1000; font-family:monospace; font-size:15px; box-shadow:0 4px 12px rgba(0,0,0,0.3);';
+  banner.textContent = 'EDIT MODE: Click anywhere on the floor plan to copy X, Y coordinates';
+  document.body.appendChild(banner);
+
+  let tempMarker = null;
+
+  map.on('click', function(e) {
+    // Round coordinates to whole numbers for clean JSON/CSV entries
+    const x = Math.round(e.latlng.lng);
+    const y = Math.round(e.latlng.lat);
+
+    // Move or place a temporary pin
+    if (tempMarker) {
+      tempMarker.setLatLng(e.latlng);
+    } else {
+      tempMarker = L.circleMarker(e.latlng, { color: '#ef4444', radius: 8 }).addTo(map);
+    }
+
+    // Format for easy pasting into JSON or CSV
+    const jsonSnippet = `"x": ${x}, "y": ${y}`;
+    navigator.clipboard.writeText(jsonSnippet);
+
+    banner.innerHTML = `Copied: <strong>${jsonSnippet}</strong> &nbsp;|&nbsp; CSV: <strong>${x},${y}</strong>`;
+  });
+}
     const sidebar = document.getElementById('sidebar');
     const searchInput = document.getElementById('search');
     let vendors = [];
