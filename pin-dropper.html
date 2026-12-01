@@ -34,10 +34,24 @@
 
   <script src="leaflet.js?v=194"></script>
   <script>
-    const imageBounds = [, ];
+ //   const imageBounds = [, ];
+
     const map = L.map('map', { crs: L.CRS.Simple, minZoom: -2 });
-    L.imageOverlay('2025-vendor-map.png', imageBounds).addTo(map);
-    map.fitBounds(imageBounds);
+const img = new Image();
+
+img.onload = function() {
+  // Automatically sets [[0, 0], [height, width]]
+  const imageBounds = [[0, 0], [this.height, this.width]];
+  L.imageOverlay('2025-vendor-map.png', imageBounds).addTo(map);
+  map.fitBounds(imageBounds);
+};
+
+img.src = '2025-vendor-map.png';
+
+    
+//    const map = L.map('map', { crs: L.CRS.Simple, minZoom: -2 });
+//    L.imageOverlay('2025-vendor-map.png', imageBounds).addTo(map);
+//    map.fitBounds(imageBounds);
 
     let vendors = [];
     let currentIndex = 0;
