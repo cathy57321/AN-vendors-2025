@@ -83,17 +83,15 @@
       `).join('');
     }
 
-    window.focusVendor = function(table) {
-      const marker = markers[table];
-      if (marker) {
-        // Make sure your directory click uses the exact same [y, x] order as your L.marker()
-          map.setView([x, y], 1);
-          marker.openPopup();
 
-//        map.setView(marker.getLatLng(), 0);
-//        marker.openPopup();
-      }
-    };
+    window.focusVendor = function(table) {
+  const marker = markers[table];
+  if (marker) {
+    // Use marker.getLatLng() directly and keep zoom at 0 so the floorplan image stays visible
+    map.setView(marker.getLatLng(), 0);
+    marker.openPopup();
+  }
+};
 
     searchInput.addEventListener('input', (e) => {
       const term = e.target.value.toLowerCase();
