@@ -27,7 +27,7 @@
 </head>
 <body>
   <div id="header">
-    <strong>Floor Map</strong>
+    <strong>2025 Vendor Map</strong>
     <input type="text" id="search" placeholder="Search vendor or table #..." />
   </div>
   <div id="main">
@@ -37,7 +37,7 @@
 
   <script src="https://cloudflare.com"></script>
   <script>
-    // Adjust [height, width] to match 2025-vendor-map.png pixel dimensions
+    // Adjust [height, width] to match map's pixel dimensions
     const imageBounds = [[0, 0], [1102, 1433]];
     const map = L.map('map', { crs: L.CRS.Simple, minZoom: -1 });
     L.imageOverlay('2025-vendor-map.png', imageBounds).addTo(map);
