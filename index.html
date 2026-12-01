@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>2025 Vendor Map</title>
-  <link rel="stylesheet" href="https://unpkg.com" crossorigin="" />
+  <link rel="stylesheet" href="https://unpkg.com" />
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html, body { height: 100%; font-family: system-ui, -apple-system, sans-serif; }
@@ -36,9 +36,9 @@
     <div id="map"></div>
   </div>
 
-  <script src="https://unpkg.com" crossorigin=""></script>
+  <script src="https://unpkg.com"></script>
   <script>
-    const imageBounds = [,];
+    const imageBounds = [[0, 0], [1102, 1433]];
     const map = L.map('map', { crs: L.CRS.Simple, minZoom: -2 });
     L.imageOverlay('2025-vendor-map.png', imageBounds).addTo(map);
     map.fitBounds(imageBounds);
