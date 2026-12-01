@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Rapid-Fire Vendor Pin Dropper</title>
+  <link rel="stylesheet" href="https://cloudflare.com" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: system-ui, sans-serif; display: flex; height: 100vh; }
+    #panel { width: 360px; padding: 16px; background: #f8fafc; border-right: 1px solid #cbd5e1; display: flex; flex-direction: column; gap: 10px; overflow-y: auto; }
+    textarea { width: 100%; height: 140px; font-family: monospace; font-size: 12px; padding: 8px; }
+    button { background: #2563eb; color: white; border: none; padding: 10px; border-radius: 6px; font-weight: 600; cursor: pointer; }
+    button:hover { background: #1d4ed8; }
+    .secondary { background: #475569; }
+    #status { padding: 12px; background: #dbeafe; border-left: 4px solid #2563eb; font-size: 14px; }
+    #map { flex: 1; background: #e2e8f0; }
+  </style>
+</head>
+<body>
+  <div id="panel">
+    <h3>1. Paste Vendor CSV</h3>
+    <p style="font-size:12px; color:#475569;">Format: <code>table,name,description,url</code></p>
+    <textarea id="csvInput" placeholder="101,Acme Robotics,Warehouse demos,https://example.com&#10;102,Blue Ridge Coffee,Free espresso,https://example.com"></textarea>
+    <button onclick="loadVendors()">Load Vendors</button>
+
+    <div id="status">Paste your CSV above and click <strong>Load Vendors</strong> to start clicking booths.</div>
+
+    <div style="display:flex; gap:8px;">
+      <button class="secondary" style="flex:1;" onclick="undoLast()">Undo Last Pin</button>
+      <button style="flex:1; background:#16a34a;" onclick="downloadJSON()">Download vendors.json</button>
+    </div>
+  </div>
+  <div id="map"></div>
+
+  <script src="https://cloudflare.com"></script>
+  <script>
+    const imageBounds = [, ];
+    const map = L.map('map', { crs: L.CRS.Simple, minZoom: -2 });
+    L.imageOverlay('2025-vendor-map.png', imageBounds).addTo(map);
+    map.fitBounds(imageBounds);
+
+    let vendors = [];
+    let currentIndex = 0;
+    const droppedMarkers = [];
+
+    function parseCSV(text) {
+      const rows = [];
+      let row = [], cur = '', inQuotes = false;
+      for (let i = 0; i < text.length; i++) {
+        const ch = text[i], next = text[i + 1];
+        if (inQuotes) {
+          if (ch === '"' && next === '"') { cur += '"'; i++; }
+          else if (ch === '"') { inQuotes = false; }
+          else { cur += ch; }
+        } else {
+          if (ch === '"') { inQuotes = true; }
+          else if (ch === ',') { row.push(cur.trim()); cur = ''; }
+          else if (ch === '\n' || (ch === '\r' && next === '\n')) {
+            if (ch === '\r') i++;
+            row.push(cur.trim());
+            if (row.some(c => c !== '')) rows.push(row);
+            row = []; cur = '';
+          } else { cur += ch; }
+        }
+      }
+      if (cur || row.length) { row.push(cur.trim()); if (row.some(c => c !== '')) rows.push(row); }
+      return rows;
+    }
+
+    function loadVendors() {
+      const rows = parseCSV(document.getElementById('csvInput').value.trim());
+      if (!rows.length) return;
+      const start = rows.toLowerCase() === 'table' ? 1 : 0;
+      vendors = rows.slice(start).map(r => ({
+        table: r || '',
+        name: r || '',
+        description: r || '',
+        url: r || '',
+        x: 0,
+        y: 0
+      }));
+      currentIndex = 0;
+      droppedMarkers.forEach(m => map.removeLayer(m));
+      droppedMarkers.length = 0;
+      updatePrompt();
+    }
+
+    function updatePrompt() {
+      const status = document.getElementById('status');
+      if (currentIndex < vendors.length) {
+        const v = vendors[currentIndex];
+        status.innerHTML = `<strong>Click booth (${currentIndex + 1} of ${vendors.length}):</strong><br>Table ${v.table} — ${v.name}`;
+      } else {
+        status.innerHTML = `<strong>All ${vendors.length} pins placed!</strong><br>Click <strong>Download vendors.json</strong> below.`;
+      }
+    }
+
+    map.on('click', function(e) {
+      if (!vendors.length || currentIndex >= vendors.length) return;
+      const x = Math.round(e.latlng.lng);
+      const y = Math.round(e.latlng.lat);
+      vendors[currentIndex].x = x;
+      vendors[currentIndex].y = y;
+
+      const marker = L.circleMarker([y, x], { radius: 6, fillColor: '#16a34a', color: '#fff', weight: 1.5, fillOpacity: 0.9 })
+        .addTo(map)
+        .bindTooltip(`Table ${vendors[currentIndex].table}`, { permanent: false });
+      droppedMarkers.push(marker);
+
+      currentIndex++;
+      updatePrompt();
+    });
+
+    function undoLast() {
+      if (currentIndex === 0) return;
+      currentIndex--;
+      vendors[currentIndex].x = 0;
+      vendors[currentIndex].y = 0;
+      const lastMarker = droppedMarkers.pop();
+      if (lastMarker) map.removeLayer(lastMarker);
+      updatePrompt();
+    }
+
+    function downloadJSON() {
+      const blob = new Blob([JSON.stringify(vendors, null, 2)], { type: 'application/json' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'vendors.json';
+      a.click();
+    }
+  </script>
+</body>
+</html>
