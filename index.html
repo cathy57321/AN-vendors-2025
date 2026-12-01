@@ -37,10 +37,10 @@
 
   <script src="https://cloudflare.com"></script>
   <script>
-    // Adjust [height, width] to match your floorplan.png pixel dimensions
+    // Adjust [height, width] to match 2025-vendor-map.png pixel dimensions
     const imageBounds = [,];
     const map = L.map('map', { crs: L.CRS.Simple, minZoom: -1 });
-    L.imageOverlay('assets/floorplan.png', imageBounds).addTo(map);
+    L.imageOverlay('2025-vendor-map.png', imageBounds).addTo(map);
     map.fitBounds(imageBounds);
 
     const sidebar = document.getElementById('sidebar');
