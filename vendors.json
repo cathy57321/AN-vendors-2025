@@ -1,18 +1,722 @@
 [
   {
-    "table": "101",
-    "name": "Acme Robotics",
-    "description": "Autonomous warehouse sorting demos.",
-    "url": "https://example.com",
-    "x": 250,
-    "y": 400
+    "table": "A1",
+    "name": "LULU",
+    "description": "Booth",
+    "url": "www.lulu.com",
+    "x": 296,
+    "y": 684
   },
   {
-    "table": "102",
-    "name": "Blue Ridge Coffee",
-    "description": "Complimentary espresso and cold brew samples.",
-    "url": "https://example.com",
+    "table": "A2",
+    "name": "BOOKFUNNEL",
+    "description": "Booth",
+    "url": "www.lulu.com",
+    "x": 382,
+    "y": 600
+  },
+  {
+    "table": "A3",
+    "name": "VOICES BY INAUDIO",
+    "description": "Booth",
+    "url": "www.lulu.com",
+    "x": 406,
+    "y": 706
+  },
+  {
+    "table": "A4",
+    "name": "ELEVENLABS",
+    "description": "Booth",
+    "url": "www.lulu.com",
+    "x": 444,
+    "y": 700
+  },
+  {
+    "table": "A5",
+    "name": "ALLIANCE OF INDEPENDENT AUTHORS",
+    "description": "Booth",
+    "url": "www.lulu.com",
+    "x": 408,
+    "y": 664
+  },
+  {
+    "table": "A6",
+    "name": "SPOTIFY FOR AUTHORS",
+    "description": "Booth",
+    "url": "www.lulu.com",
+    "x": 448,
+    "y": 662
+  },
+  {
+    "table": "B1",
+    "name": "SPOKEN",
+    "description": "Booth",
+    "url": "www.lulu.com",
+    "x": 300,
+    "y": 1216
+  },
+  {
+    "table": "B2",
+    "name": "PINK FLAMINGO PRODUCTIONS",
+    "description": "Booth",
+    "url": "www.lulu.com",
+    "x": 344,
+    "y": 1218
+  },
+  {
+    "table": "B3",
+    "name": "CURIOS",
+    "description": "Booth",
+    "url": "www.lulu.com",
+    "x": 382,
+    "y": 1216
+  },
+  {
+    "table": "B4",
+    "name": "ACX, KINDLEDIRECTPUBLISHING, AMAZON ADS",
+    "description": "Booth",
+    "url": "www.lulu.com",
+    "x": 438,
+    "y": 1132
+  },
+  {
+    "table": "B5",
+    "name": "AUTHORSCALE",
+    "description": "Booth",
+    "url": "www.lulu.com",
+    "x": 436,
+    "y": 1088
+  },
+  {
+    "table": "B6",
+    "name": "AUTOCRIT",
+    "description": "Booth",
+    "url": "www.lulu.com",
+    "x": 438,
+    "y": 1044
+  },
+  {
+    "table": "B7",
+    "name": "BOOKVAULT",
+    "description": "Booth",
+    "url": "www.lulu.com",
+    "x": 440,
+    "y": 988
+  },
+  {
+    "table": "B8",
+    "name": "EDITORIAL FREELANCERS ASSOCIATION",
+    "description": "Booth",
+    "url": "www.lulu.com",
+    "x": 440,
+    "y": 946
+  },
+  {
+    "table": "B9",
+    "name": "SUDOWRITE",
+    "description": "Booth",
+    "url": "www.lulu.com",
+    "x": 440,
+    "y": 902
+  },
+  {
+    "table": "B10",
+    "name": "WRITTEN WORD MEDIA",
+    "description": "Booth",
+    "url": "www.lulu.com",
+    "x": 440,
+    "y": 842
+  },
+  {
+    "table": "B11",
+    "name": "INGRAMSPARK",
+    "description": "Booth",
+    "url": "www.lulu.com",
+    "x": 440,
+    "y": 798
+  },
+  {
+    "table": "B12",
+    "name": "PROWRITINGAID",
+    "description": "Booth",
+    "url": "www.lulu.com",
+    "x": 442,
+    "y": 754
+  },
+  {
+    "table": "IAM",
+    "name": "INDIE AUTHOR MAGAZINE",
+    "description": "Booth",
+    "url": "www.lulu.com",
+    "x": 264,
+    "y": 498
+  },
+  {
+    "table": "ANC",
+    "name": "AUTHOR NATION CONCIERGE",
+    "description": "Booth",
+    "url": "www.lulu.com",
+    "x": 300,
+    "y": 498
+  },
+  {
+    "table": "C1",
+    "name": "Author's Republic",
+    "description": "Audio",
+    "url": "www.lulu.com",
+    "x": 522,
+    "y": 1026
+  },
+  {
+    "table": "C2",
+    "name": "Author's Republic",
+    "description": "Audio",
+    "url": "www.lulu.com",
     "x": 520,
-    "y": 400
+    "y": 1056
+  },
+  {
+    "table": "C3",
+    "name": "Soundbooth Theater",
+    "description": "Audio",
+    "url": "www.lulu.com",
+    "x": 524,
+    "y": 1092
+  },
+  {
+    "table": "C4",
+    "name": "Caleb Summers Audio",
+    "description": "Audio",
+    "url": "www.lulu.com",
+    "x": 522,
+    "y": 1126
+  },
+  {
+    "table": "C5",
+    "name": "Studio Moonfall",
+    "description": "Other",
+    "url": "www.lulu.com",
+    "x": 576,
+    "y": 1128
+  },
+  {
+    "table": "C6",
+    "name": "Elanders Americas",
+    "description": "Other",
+    "url": "www.lulu.com",
+    "x": 574,
+    "y": 1090
+  },
+  {
+    "table": "C7",
+    "name": "Harmony Alexa Press",
+    "description": "Publishing",
+    "url": "www.lulu.com",
+    "x": 574,
+    "y": 1056
+  },
+  {
+    "table": "C8",
+    "name": "Outliers Writing Univ",
+    "description": "Courses",
+    "url": "www.lulu.com",
+    "x": 576,
+    "y": 1022
+  },
+  {
+    "table": "D1",
+    "name": "Misadventures Media / Carla King Publishing?",
+    "description": "Other",
+    "url": "www.lulu.com",
+    "x": 632,
+    "y": 1024
+  },
+  {
+    "table": "D2",
+    "name": "n/a",
+    "description": "n/a",
+    "url": "www.lulu.com",
+    "x": 628,
+    "y": 1056
+  },
+  {
+    "table": "D3",
+    "name": "Lakeside Book Co",
+    "description": "Publishing",
+    "url": "www.lulu.com",
+    "x": 632,
+    "y": 1092
+  },
+  {
+    "table": "D4",
+    "name": "Launch My Book",
+    "description": "Publishing",
+    "url": "www.lulu.com",
+    "x": 630,
+    "y": 1128
+  },
+  {
+    "table": "D5",
+    "name": "Story Origin",
+    "description": "Software / Tech / AI",
+    "url": "www.lulu.com",
+    "x": 686,
+    "y": 1128
+  },
+  {
+    "table": "D6",
+    "name": "Plottr",
+    "description": "Software / Tech / AI",
+    "url": "www.lulu.com",
+    "x": 686,
+    "y": 1090
+  },
+  {
+    "table": "D7",
+    "name": "Vellum",
+    "description": "Software / Tech / AI",
+    "url": "www.lulu.com",
+    "x": 682,
+    "y": 1056
+  },
+  {
+    "table": "D8",
+    "name": "Book Report",
+    "description": "Software / Tech / AI",
+    "url": "www.lulu.com",
+    "x": 684,
+    "y": 1024
+  },
+  {
+    "table": "E1",
+    "name": "REEDSY",
+    "description": "Endcap",
+    "url": "www.lulu.com",
+    "x": 550,
+    "y": 996
+  },
+  {
+    "table": "E2",
+    "name": "BOOKBUB",
+    "description": "Endcap",
+    "url": "www.lulu.com",
+    "x": 656,
+    "y": 994
+  },
+  {
+    "table": "E3",
+    "name": "GENIUSLINK & BOOKLINKER",
+    "description": "Endcap",
+    "url": "www.lulu.com",
+    "x": 548,
+    "y": 942
+  },
+  {
+    "table": "E4",
+    "name": "DRAFT2DIGITAL",
+    "description": "Endcap",
+    "url": "www.lulu.com",
+    "x": 658,
+    "y": 942
+  },
+  {
+    "table": "E5",
+    "name": "PUBLISHDRIVE",
+    "description": "Endcap",
+    "url": "www.lulu.com",
+    "x": 548,
+    "y": 780
+  },
+  {
+    "table": "E6",
+    "name": "INDIE AUTHOR BOOK SERVICES",
+    "description": "Endcap",
+    "url": "www.lulu.com",
+    "x": 652,
+    "y": 780
+  },
+  {
+    "table": "E7",
+    "name": "BLACK CHATEAU",
+    "description": "Endcap",
+    "url": "www.lulu.com",
+    "x": 764,
+    "y": 1056
+  },
+  {
+    "table": "E8",
+    "name": "CREATORWOOD",
+    "description": "Endcap",
+    "url": "www.lulu.com",
+    "x": 760,
+    "y": 932
+  },
+  {
+    "table": "E9",
+    "name": "PUBLISHER CHAMP",
+    "description": "Endcap",
+    "url": "www.lulu.com",
+    "x": 756,
+    "y": 806
+  },
+  {
+    "table": "E10",
+    "name": "TANTOR",
+    "description": "Endcap",
+    "url": "www.lulu.com",
+    "x": 918,
+    "y": 810
+  },
+  {
+    "table": "E11",
+    "name": "SCRIBE SHADOW / WORDCOUNT",
+    "description": "Endcap",
+    "url": "www.lulu.com",
+    "x": 924,
+    "y": 930
+  },
+  {
+    "table": "E12",
+    "name": "SHELF LIFE",
+    "description": "Endcap",
+    "url": "www.lulu.com",
+    "x": 932,
+    "y": 1056
+  },
+  {
+    "table": "E13",
+    "name": "GOOGLE PLAY BOOKS",
+    "description": "Endcap",
+    "url": "www.lulu.com",
+    "x": 552,
+    "y": 1158
+  },
+  {
+    "table": "E14",
+    "name": "STORY STREAM EDITOR",
+    "description": "Endcap",
+    "url": "www.lulu.com",
+    "x": 660,
+    "y": 1156
+  },
+  {
+    "table": "F1",
+    "name": "Michael James Bell",
+    "description": "Audio",
+    "url": "www.lulu.com",
+    "x": 522,
+    "y": 814
+  },
+  {
+    "table": "F2",
+    "name": "Audiobook Experience",
+    "description": "Audio",
+    "url": "www.lulu.com",
+    "x": 522,
+    "y": 846
+  },
+  {
+    "table": "F3",
+    "name": "n/a",
+    "description": "n/a",
+    "url": "www.lulu.com",
+    "x": 526,
+    "y": 878
+  },
+  {
+    "table": "F4",
+    "name": "Audio Sorceress",
+    "description": "Audio",
+    "url": "www.lulu.com",
+    "x": 524,
+    "y": 912
+  },
+  {
+    "table": "F5",
+    "name": "Get Shelf Life",
+    "description": "Promotion",
+    "url": "www.lulu.com",
+    "x": 574,
+    "y": 910
+  },
+  {
+    "table": "F6",
+    "name": "Calli",
+    "description": "Promotion",
+    "url": "www.lulu.com",
+    "x": 572,
+    "y": 874
+  },
+  {
+    "table": "F7",
+    "name": "Build Your Author Brand",
+    "description": "Promotion",
+    "url": "www.lulu.com",
+    "x": 572,
+    "y": 840
+  },
+  {
+    "table": "F8",
+    "name": "BlueInk Review",
+    "description": "Promotion",
+    "url": "www.lulu.com",
+    "x": 570,
+    "y": 816
+  },
+  {
+    "table": "G1",
+    "name": "Liquid Mind Publishing",
+    "description": "Promotion",
+    "url": "www.lulu.com",
+    "x": 628,
+    "y": 812
+  },
+  {
+    "table": "G2",
+    "name": "n/a",
+    "description": "n/a",
+    "url": "www.lulu.com",
+    "x": 626,
+    "y": 846
+  },
+  {
+    "table": "G3",
+    "name": "Chanticleer Book Reviews",
+    "description": "Promotion",
+    "url": "www.lulu.com",
+    "x": 626,
+    "y": 878
+  },
+  {
+    "table": "G4",
+    "name": "Chanticleer Book Reviews",
+    "description": "Promotion",
+    "url": "www.lulu.com",
+    "x": 628,
+    "y": 910
+  },
+  {
+    "table": "G5",
+    "name": "Andrews Artistry",
+    "description": "Author Services",
+    "url": "www.lulu.com",
+    "x": 682,
+    "y": 908
+  },
+  {
+    "table": "G6",
+    "name": "Atmosphere Press",
+    "description": "Author Services",
+    "url": "www.lulu.com",
+    "x": 678,
+    "y": 874
+  },
+  {
+    "table": "G7",
+    "name": "Digital Authors Toolkit",
+    "description": "Author Services",
+    "url": "www.lulu.com",
+    "x": 676,
+    "y": 844
+  },
+  {
+    "table": "G8",
+    "name": "Catt Editing",
+    "description": "Author Services",
+    "url": "www.lulu.com",
+    "x": 678,
+    "y": 812
+  },
+  {
+    "table": "H1",
+    "name": "Novelio",
+    "description": "Software / Tech / AI",
+    "url": "www.lulu.com",
+    "x": 798,
+    "y": 1026
+  },
+  {
+    "table": "H2",
+    "name": "Writer's Room",
+    "description": "Software / Tech / AI",
+    "url": "www.lulu.com",
+    "x": 832,
+    "y": 1024
+  },
+  {
+    "table": "H3",
+    "name": "n/a",
+    "description": "n/a",
+    "url": "www.lulu.com",
+    "x": 866,
+    "y": 1024
+  },
+  {
+    "table": "H4",
+    "name": "Plotdrive",
+    "description": "Software / Tech / AI",
+    "url": "www.lulu.com",
+    "x": 898,
+    "y": 1026
+  },
+  {
+    "table": "H5",
+    "name": "J Caleb Design",
+    "description": "Author Services",
+    "url": "www.lulu.com",
+    "x": 898,
+    "y": 1084
+  },
+  {
+    "table": "H6",
+    "name": "Author Boost IO",
+    "description": "Author Services",
+    "url": "www.lulu.com",
+    "x": 862,
+    "y": 1084
+  },
+  {
+    "table": "H7",
+    "name": "Demonza",
+    "description": "Author Services",
+    "url": "www.lulu.com",
+    "x": 832,
+    "y": 1082
+  },
+  {
+    "table": "H8",
+    "name": "Demonza",
+    "description": "Author Services",
+    "url": "www.lulu.com",
+    "x": 802,
+    "y": 1082
+  },
+  {
+    "table": "I1",
+    "name": "Vinci Books",
+    "description": "Cover Design",
+    "url": "www.lulu.com",
+    "x": 796,
+    "y": 904
+  },
+  {
+    "table": "I2",
+    "name": "Author Anchor",
+    "description": "Cover Design",
+    "url": "www.lulu.com",
+    "x": 828,
+    "y": 902
+  },
+  {
+    "table": "I3",
+    "name": "IBPA",
+    "description": "Cover Design",
+    "url": "www.lulu.com",
+    "x": 862,
+    "y": 904
+  },
+  {
+    "table": "I4",
+    "name": "Script Weaver Editing",
+    "description": "Cover Design",
+    "url": "www.lulu.com",
+    "x": 892,
+    "y": 904
+  },
+  {
+    "table": "I5",
+    "name": "Atticus",
+    "description": "Software / Tech / AI",
+    "url": "www.lulu.com",
+    "x": 894,
+    "y": 958
+  },
+  {
+    "table": "I6",
+    "name": "Scrivener",
+    "description": "Software / Tech / AI",
+    "url": "www.lulu.com",
+    "x": 862,
+    "y": 958
+  },
+  {
+    "table": "I7",
+    "name": "Book Launchers",
+    "description": "Software / Tech / AI",
+    "url": "www.lulu.com",
+    "x": 828,
+    "y": 956
+  },
+  {
+    "table": "I8",
+    "name": "Laterpress",
+    "description": "Software / Tech / AI",
+    "url": "www.lulu.com",
+    "x": 796,
+    "y": 956
+  },
+  {
+    "table": "J1",
+    "name": "Kobo Writing Life",
+    "description": "Other",
+    "url": "www.lulu.com",
+    "x": 788,
+    "y": 784
+  },
+  {
+    "table": "J2",
+    "name": "Kickstarter",
+    "description": "Other",
+    "url": "www.lulu.com",
+    "x": 820,
+    "y": 786
+  },
+  {
+    "table": "J3",
+    "name": "Wide for the Win",
+    "description": "Other",
+    "url": "www.lulu.com",
+    "x": 856,
+    "y": 782
+  },
+  {
+    "table": "J4",
+    "name": "Novelist, Inc.",
+    "description": "Other",
+    "url": "www.lulu.com",
+    "x": 884,
+    "y": 782
+  },
+  {
+    "table": "J5",
+    "name": "Edits by Stacey",
+    "description": "Cover Design",
+    "url": "www.lulu.com",
+    "x": 890,
+    "y": 838
+  },
+  {
+    "table": "J6",
+    "name": "Novel90 AutoCrit",
+    "description": "Cover Design",
+    "url": "www.lulu.com",
+    "x": 858,
+    "y": 838
+  },
+  {
+    "table": "J7",
+    "name": "Gatekeeper Press",
+    "description": "Cover Design",
+    "url": "www.lulu.com",
+    "x": 824,
+    "y": 838
+  },
+  {
+    "table": "J8",
+    "name": "Content for Everyone",
+    "description": "Cover Design",
+    "url": "www.lulu.com",
+    "x": 792,
+    "y": 838
   }
 ]
