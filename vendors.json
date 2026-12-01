@@ -1,0 +1,18 @@
+[
+  {
+    "table": "101",
+    "name": "Acme Robotics",
+    "description": "Autonomous warehouse sorting demos.",
+    "url": "https://example.com",
+    "x": 250,
+    "y": 400
+  },
+  {
+    "table": "102",
+    "name": "Blue Ridge Coffee",
+    "description": "Complimentary espresso and cold brew samples.",
+    "url": "https://example.com",
+    "x": 520,
+    "y": 400
+  }
+]
