@@ -85,22 +85,29 @@ img.src = '2025-vendor-map.png';
     }
 
     function loadVendors() {
-      const rows = parseCSV(document.getElementById('csvInput').value.trim());
-      if (!rows.length) return;
-      const start = rows.toLowerCase() === 'table' ? 1 : 0;
-      vendors = rows.slice(start).map(r => ({
-        table: r || '',
-        name: r || '',
-        description: r || '',
-        url: r || '',
-        x: 0,
-        y: 0
-      }));
-      currentIndex = 0;
-      droppedMarkers.forEach(m => map.removeLayer(m));
-      droppedMarkers.length = 0;
-      updatePrompt();
-    }
+  const rows = parseCSV(document.getElementById('csvInput').value.trim());
+  if (!rows.length) return;
+
+  // Check the first cell of the first row (rows[0][0]) for the 'table' header
+  const firstCell = (rows[0][0] || '').trim().toLowerCase();
+  const start = firstCell === 'table' ? 1 : 0;
+
+  // Map each column index (r[0], r[1], r[2], r[3]) to its matching property
+  vendors = rows.slice(start).map(r => ({
+    table: (r[0] || '').trim(),
+    name: (r[1] || '').trim(),
+    description: (r[2] || '').trim(),
+    url: (r[3] || '').trim(),
+    x: 0,
+    y: 0
+  }));
+
+  currentIndex = 0;
+  droppedMarkers.forEach(m => map.removeLayer(m));
+  droppedMarkers.length = 0;
+  updatePrompt();
+}
+
 
     function updatePrompt() {
       const status = document.getElementById('status');
