@@ -86,8 +86,12 @@
     window.focusVendor = function(table) {
       const marker = markers[table];
       if (marker) {
-        map.setView(marker.getLatLng(), 0);
-        marker.openPopup();
+        // Make sure your directory click uses the exact same [y, x] order as your L.marker()
+map.setView([vendor.y, vendor.x], 1);
+marker.openPopup();
+
+//        map.setView(marker.getLatLng(), 0);
+//        marker.openPopup();
       }
     };
 
