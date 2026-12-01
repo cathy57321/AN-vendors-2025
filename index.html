@@ -83,12 +83,11 @@
       `).join('');
     }
 
-
     window.focusVendor = function(table) {
   const marker = markers[table];
   if (marker) {
-    // Use marker.getLatLng() directly and keep zoom at 0 so the floorplan image stays visible
-    map.setView(marker.getLatLng(), 0);
+    // Pan to the pin while keeping the exact current zoom level
+    map.panTo(marker.getLatLng());
     marker.openPopup();
   }
 };
