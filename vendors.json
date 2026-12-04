@@ -10,40 +10,40 @@
   {
     "table": "A2",
     "name": "BOOKFUNNEL",
-    "description": "Booth",
-    "url": "www.lulu.com",
+    "description": "Distribution",
+    "url": "https://www.bookfunnel.com",
     "x": 382,
     "y": 600
   },
   {
     "table": "A3",
     "name": "VOICES BY INAUDIO",
-    "description": "Booth",
-    "url": "www.lulu.com",
+    "description": "Audio",
+    "url": "https://www.voicesbyinaudio.com/",
     "x": 406,
     "y": 706
   },
   {
     "table": "A4",
     "name": "ELEVENLABS",
-    "description": "Booth",
-    "url": "www.lulu.com",
+    "description": "Audio",
+    "url": "https://elevenlabs.io/",
     "x": 444,
     "y": 700
   },
   {
     "table": "A5",
     "name": "ALLIANCE OF INDEPENDENT AUTHORS",
-    "description": "Booth",
-    "url": "www.lulu.com",
+    "description": "Courses",
+    "url": "https://www.allianceindependentauthors.org/",
     "x": 408,
     "y": 664
   },
   {
     "table": "A6",
     "name": "SPOTIFY FOR AUTHORS",
-    "description": "Booth",
-    "url": "www.lulu.com",
+    "description": "Audio",
+    "url": "https://open.spotify.com/",
     "x": 448,
     "y": 662
   },
